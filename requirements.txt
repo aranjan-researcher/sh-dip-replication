@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.7
+
+# Optional: enables the LSTM arm of the base-learner comparison.
+# CPU-only install strongly recommended -- the default PyPI wheel pulls in
+# several hundred MB to several GB of CUDA libraries that provide no benefit
+# on CPU-only workloads:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# If torch is not installed, the pipeline degrades gracefully and skips
+# the LSTM arm (RandomForest and MLP comparisons still run).

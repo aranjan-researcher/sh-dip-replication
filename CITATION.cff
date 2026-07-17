@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "SH-DIP Replication Package"
+authors:
+  - family-names: "Ranjan"
+    given-names: "Ashish"
+  - family-names: "Khan"
+    given-names: "Tayyab"
+  - family-names: "Singh"
+    given-names: "Vibhav Prakash"
+  - family-names: "Zakaria"
+    given-names: "Mohd Hafiz"
+  - family-names: "Ahmadian"
+    given-names: "Ali"
+preferred-citation:
+  type: article
+  title: "SH-DIP: A Self-Healing Distributed Intelligence Protocol for Disaster Management under Node Failures"
+  authors:
+    - family-names: "Ranjan"
+      given-names: "Ashish"
+    - family-names: "Khan"
+      given-names: "Tayyab"
+    - family-names: "Singh"
+      given-names: "Vibhav Prakash"
+    - family-names: "Zakaria"
+      given-names: "Mohd Hafiz"
+    - family-names: "Ahmadian"
+      given-names: "Ali"
+  journal: "Future Generation Computer Systems"
+  year: 2026
+  # DOI / volume / pages / URL: fill in once assigned by the journal.
